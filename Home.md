@@ -1,4 +1,3 @@
-Welcome to the maven-repository wiki!
 # Build and Run app in command line.
 * Make sure you have Gradle installed 
     - Type `which gradle`
