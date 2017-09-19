@@ -13,3 +13,4 @@ Welcome to the maven-repository wiki!
     - Execute `./gradlew installDebug`on Mac/Linux and `gradlew installDebug` on Windows.
 
 # Build and Run app in Android Studio.
+    - [Install](https://developer.android.com/studio/install.html?gclid=Cj0KCQjwgIPOBRDnARIsAHA1X3Qw3aTRJjCdpvYpDfe536ElLV7Aqc93LgwlLhlq2wSApwz-QkmzbEMaAqh1EALw_wcB) Android Studio
