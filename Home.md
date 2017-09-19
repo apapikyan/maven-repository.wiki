@@ -1,6 +1,7 @@
 Welcome to the maven-repository wiki!
 # Build and Run app in command line.
-* Make sure you have Gradle installed, `which gradle`
+* Make sure you have Gradle installed 
+    - Type `which gradle`
     - Install [Gradle](https://code.visualstudio.com/download) if needed
     
 * Build apk
