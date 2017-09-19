@@ -9,4 +9,4 @@ Welcome to the maven-repository wiki!
 
 ### Run apk
     1. Connect your device or start emuliator
-    2. Execute `./gradlew installDebug`
+    2. Execute `./gradlew installDebug`on Mac/Linux and `gradlew installDebug` on Windows.
