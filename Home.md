@@ -1,11 +1,11 @@
 Welcome to the maven-repository wiki!
-* Build and Run app in command line.
-    - Make sure you have Gradle installed, `which gradle`
+# Build and Run app in command line.
+    * Make sure you have Gradle installed, `which gradle`
     - Install [Gradle](https://code.visualstudio.com/download) if needed
-    - Enter into app root directory
-
-### Build apk
-    1. Execute `./gradlew assembleDebug` on Mac/Linux and `gradlew assembleDebug` on Windows.
+    
+   * Build apk
+   - Enter into app root directory
+   - Execute `./gradlew assembleDebug` on Mac/Linux and `gradlew assembleDebug` on Windows.
 
 ### Run apk
     1. Connect your device or start emuliator
