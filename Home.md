@@ -7,7 +7,7 @@
 * Build apk
    - Enter into app root directory
    - Create three files for three different environments, call them `data.yml`, `prod-data.yml`, `staging-data.yml` 
-   - Add needed data into yml fils with this format - `key: value`
+   - Add needed data into yml files with this format - `key: value`
    - Execute `./gradlew assembleDevDebug` if you want to build dev version, for prod - `./gradlew assembleProdDebug` and for staging `./gradlew assembleStagingDebug`.
 
 * Run apk
