@@ -2,10 +2,11 @@
 * Make sure you have Gradle installed 
     - Type `which gradle`
     - Install [Gradle](https://gradle.org/install/) if needed
-    - An easy way to install `brew update && brew install gradle`
+    - An easy way to install gradle - `brew update && brew install gradle`
     
 * Build apk
    - Enter into app root directory
+   - Create 3 `.yml` files for 3 different environments, call them `data.yml`, `prod-data.yml`, `staging-data.yml` 
    - Execute `./gradlew assembleDebug` on Mac/Linux and `gradlew assembleDebug` on Windows.
 
 * Run apk
