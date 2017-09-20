@@ -1,7 +1,8 @@
 # Build and Run app in command line.
 * Make sure you have Gradle installed 
     - Type `which gradle`
-    - Install [Gradle](https://code.visualstudio.com/download) if needed
+    - Install [Gradle](https://gradle.org/install/) if needed
+    - An easy way to install `brew update && brew install gradle`
     
 * Build apk
    - Enter into app root directory
