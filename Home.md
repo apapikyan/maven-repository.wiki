@@ -8,7 +8,7 @@
    - Enter into app root directory
    - Create three files for three different environments, call them `data.yml`, `prod-data.yml`, `staging-data.yml` 
    - Add needed data into yml files with this format - `key: value`, e.g. (`app_name: Myia dev`)
-   - Execute `./gradlew assembleDevDebug` if you want to build dev version, for prod - `./gradlew assembleProdDebug` and for staging `./gradlew assembleStagingDebug`.
+   - Execute `./gradlew assembleDevDebug` if you want to build dev version, for prod - `./gradlew assembleProdDebug` and for staging `./gradlew assembleStagingDebug`
 
 * Run apk
     - Connect your device or start emuliator
