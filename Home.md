@@ -8,7 +8,7 @@
    - Enter into app root directory
    - Create three files for three different environments, call them `data.yml`, `prod-data.yml`, `staging-data.yml` 
    - Add needed data into yml fils with this format - `key: value`
-   - Execute `./gradlew assembleDebug` on Mac/Linux and `gradlew assembleDebug` on Windows.
+   - Execute `./gradlew assembleDevDebug` if you want to build dev version, for prod - `./gradlew assembleDevDebug` and for staging `./gradlew assembleStagingDebug`.
 
 * Run apk
     - Connect your device or start emuliator
