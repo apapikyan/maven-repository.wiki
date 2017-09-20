@@ -6,7 +6,8 @@
     
 * Build apk
    - Enter into app root directory
-   - Create 3 `.yml` files for 3 different environments, call them `data.yml`, `prod-data.yml`, `staging-data.yml` 
+   - Create three files for three different environments, call them `data.yml`, `prod-data.yml`, `staging-data.yml` 
+   - Add needed data into yml fils with this format - `key: value`
    - Execute `./gradlew assembleDebug` on Mac/Linux and `gradlew assembleDebug` on Windows.
 
 * Run apk
